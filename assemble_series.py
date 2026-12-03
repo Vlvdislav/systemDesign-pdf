@@ -1,4 +1,4 @@
-"""Merge the five volumes, preserving navigable bookmarks and internal links.
+"""Merge the six volumes, preserving navigable bookmarks and internal links.
 
 Run with Python 3 and PyMuPDF installed from the repository root.
 """
@@ -12,6 +12,7 @@ names = [
     "Распределённые данные и события",
     "Архитектура, надёжность и безопасность",
     "Методология и проектирование систем",
+    "Практикум по проектированию систем",
 ]
 combined = fitz.open()
 toc = []
